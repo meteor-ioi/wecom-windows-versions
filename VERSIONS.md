@@ -1,5 +1,6 @@
 | 版本号 | 安装包大小 | 官方下载直链 |
 | :--- | :--- | :--- |
+| 5.0.16.6016 | 653.11 MB | [https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.16.6016.exe](https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.16.6016.exe) |
 | 5.0.13.6005 | 628.7 MB | [https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.13.6005.exe](https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.13.6005.exe) |
 | 5.0.12.6018 | 628.07 MB | [https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.12.6018.exe](https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.12.6018.exe) |
 | 5.0.12.6013 | 628.02 MB | [https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.12.6013.exe](https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.12.6013.exe) |
