@@ -82,9 +82,7 @@ def update_versions_md(version, size_mb, url):
             break
     if header_idx != -1:
         lines.insert(header_idx + 1, new_row)
-        versions_file.write_text("
-".join(lines) + "
-", encoding="utf-8")
+        versions_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
         print(f"Updated VERSIONS.md with new version {version}")
 
 def main():
