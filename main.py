@@ -73,6 +73,9 @@ def update_versions_md(version, size_mb, url):
     if not versions_file.exists():
         return
     content = versions_file.read_text(encoding="utf-8")
+    if f"| {version} " in content:
+        print(f"Version {version} already recorded in VERSIONS.md, skipping duplicate insert.")
+        return
     new_row = f"| {version} | {size_mb} MB | [{url}]({url}) |"
     lines = content.splitlines()
     header_idx = -1
